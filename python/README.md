@@ -1,25 +1,24 @@
 # AIML Practicals — Python (Units 3 & 4)
 
-Prepared according to the uploaded unit-wise practical syllabus.
+Each practical program is saved in its own Python file, following the uploaded unit-wise practical syllabus.
 
 ## Unit 3 — Knowledge Representation and Reasoning
-- Practical 13: Blocks World state validation
-- Practical 14: University Course Advisory
-- Practical 15: Resolution Principle
-- Practical 16: Semantic Network and Forward Chaining
-- Practical 17: Legal Eligibility Checker
-- Practical 18: IF-THEN Expert System for Fault Diagnosis
+- [Program 13.py](./Program%2013.py) — Blocks World state validation
+- [Program 14.py](./Program%2014.py) — University Course Advisory
+- [Program 15.py](./Program%2015.py) — Resolution Principle and Unification demo
+- [Program 16.py](./Program%2016.py) — Semantic Network and Forward Chaining
+- [Program 17.py](./Program%2017.py) — Legal Eligibility Checker
+- [Program 18.py](./Program%2018.py) — IF-THEN Expert System for Fault Diagnosis
 
 ## Unit 4 — Reasoning Under Uncertainty and Game Playing
-- Practical 19: Bayes' Theorem
-- Practical 20: Bayesian Network joint probability (Burglary–Alarm)
-- Practical 21: Confidence factors
-- Practical 22: Probabilistic weather prediction
-- Practical 23: Tic-Tac-Toe Min-Max
-- Practical 24: Alpha-Beta Pruning
+- [Program 19.py](./Program%2019.py) — Bayes' Theorem
+- [Program 20.py](./Program%2020.py) — Bayesian Network joint probability
+- [Program 21.py](./Program%2021.py) — Confidence factors
+- [Program 22.py](./Program%2022.py) — Weather prediction using probability
+- [Program 23.py](./Program%2023.py) — Tic-Tac-Toe Min-Max
+- [Program 24.py](./Program%2024.py) — Alpha-Beta Pruning
 
-Run with Python 3:
+Run each program independently using Python 3, for example:
 ```bash
-python Unit3_Knowledge_Representation.py
-python Unit4_Uncertainty_GamePlaying.py
+python "Program 13.py"
 ```
